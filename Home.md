@@ -23,9 +23,9 @@ Our documentation is organized into various sections to assist you in learning, 
 
 6. **[Community and Contributions](./community)**: Join our vibrant community! Here, you'll find guidelines on how to contribute to Ribbit, report bugs, or propose new features.
 
-7. **[Version History](./Version History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
+7. **[Version History](./Version-History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
 
-8. **[Future Development](./Future Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
+8. **[Future Development](./Future-Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
 
 ---
 
