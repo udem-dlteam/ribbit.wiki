@@ -11,7 +11,7 @@ With its small footprint and versatile extensibility, Ribbit is perfect for exte
 ## **Navigate through our Documentation**
 Our documentation is organized into various sections to assist you in learning, implementing, and extending Ribbit effectively:
 
-1. **[Quick Overview](./quick_overview.md)**: Start here for a brief introduction to Ribbit, its core features, and its applications.
+1. **[Quick Overview](./Quick-Overview)**: Start here for a brief introduction to Ribbit, its core features, and its applications.
 
 2. **[Getting Started](./getting_started.md)**: This section guides you through the installation and setup process of Ribbit across various platforms.
 
