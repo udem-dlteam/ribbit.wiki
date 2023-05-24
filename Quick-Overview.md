@@ -2,18 +2,20 @@
 
 ## What is Ribbit?
 
-Ribbit is a compact, extensible, and lightweight virtual machine specifically designed for the Scheme programming language. Scheme, a member of the Lisp family, is renowned for its minimalistic design and expressive power. With its 4 KB executable footprint, Ribbit is one of the most compact Scheme systems available. What sets it apart is its support for a Read-Eval-Print-Loop (REPL), an interactive development environment. Ribbit achieves the delicate balance of providing users with a powerful, extensible, and interactive Scheme system in a compact package.
+Ribbit is a compact and extensible system, consisting of a Scheme compiler (RSC) and multiple virtual machines (RVMs), designed to support the Scheme programming language. Scheme, a member of the Lisp family, is known for its minimalistic design and the expressive power of its constructs.
+
+The Ribbit Scheme Compiler (RSC) translates Scheme programs into a platform-independent intermediate representation called ribn (Ribbit Intermediate Bytecode Representation). This intermediate representation can then be interpreted by the Ribbit Virtual Machines (RVMs). The RVMs are lightweight interpreters written in different host languages like JavaScript, Python, and Scheme, allowing the Ribbit Scheme programs to run on a variety of platforms.
+
+One of Ribbit's key features is its small footprint. With an executable footprint of just 4 KB, Ribbit stands as one of the most compact Scheme implementations available. Despite its small size, it doesn't compromise on functionality, offering a full-featured REPL (Read-Eval-Print-Loop) for interactive development.
 
 ## Why Use Ribbit?
 
-Ribbit was born out of the motivation for code mobility. It is designed for scenarios where an executable program needs to be embedded in a document, email, or website, ensuring its size remains small enough to minimize transmission or loading time, or to satisfy space constraints. 
+The design of Ribbit is largely motivated by code mobility, where an executable program can be embedded in a document, email, or website. Ribbit's compactness ensures that program size remains small to minimize transmission or loading time, or to satisfy space constraints. 
 
-While the space used during the program's execution is secondary, Ribbit ensures compactness at all stages. Ribbit is even smaller than PICOBIT, which currently ranges between 5-15 KB on PIC microcontrollers and lacks a REPL due to its design.
+Implementing a Scheme system with such a minimal footprint is indeed challenging. Scheme requires support for non-trivial features such as closures, tail calls, first-class continuations, and automatic memory management. Ribbit manages to pack these features within its small footprint, providing a minimalistic yet powerful tool for users.
 
-Aiming for a blend of minimalism and functionality, Ribbit sets a target of fitting a REPL and as extensive a library as possible within its tiny footprint. This is a challenging goal as a Scheme system must support non-trivial features like closures, tail calls, first-class continuations, and automatic memory management. 
-
-Whether you're looking to embed a language in a larger software, operate in a resource-constrained microcontroller, or facilitate mobile code transmission, Ribbit is your efficient and minimalistic solution.
+Whether you're embedding a language in larger software, operating in a resource-constrained microcontroller, or facilitating mobile code transmission, Ribbit is an efficient and minimalistic solution.
 
 ---
 
-Remember, this section serves as an introduction to Ribbit. For more detailed information on installation, extending Ribbit, its architecture, and more, please refer to the respective sections in our documentation.
+For more details on the Ribbit architecture, the RSC Compiler, the Ribbit VMs, and other aspects of Ribbit, please refer to the respective sections in our documentation.
