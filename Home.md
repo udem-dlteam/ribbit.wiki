@@ -23,7 +23,7 @@ Our documentation is organized into various sections to assist you in learning, 
 
 6. **[Version History](./6.-Version-History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
 
-7. **[Future Development](./Future-Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
+7. **[Future Development](./7.-Future-Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
 
 ---
 
