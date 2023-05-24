@@ -1,4 +1,4 @@
-# Welcome to the Ribbit Documentation!
+## Welcome to the Ribbit Documentation!
 
 Ribbit is a portable and lightweight virtual machine designed specifically for resource-constrained environments. It's extensible and customizable, allowing for a powerful yet minimalistic approach to coding.
 
