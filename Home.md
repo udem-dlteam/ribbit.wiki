@@ -11,17 +11,17 @@ With its small footprint and versatile extensibility, Ribbit is perfect for exte
 ## **Navigate through our Documentation**
 Our documentation is organized into various sections to assist you in learning, implementing, and extending Ribbit effectively:
 
-1. **[Quick Overview](./Quick-Overview)**: Start here for a brief introduction to Ribbit, its core features, and its applications.
+1. **[Quick Overview](./1.-Quick-Overview)**: Start here for a brief introduction to Ribbit, its core features, and its applications.
 
-2. **[Getting Started](./getting-started)**: This section guides you through the installation and setup process of Ribbit across various platforms.
+2. **[Getting Started](./2.-getting-started)**: This section guides you through the installation and setup process of Ribbit across various platforms.
 
-3. **[Language Features and Extending Ribbit](./Language-Features-and-Extending-Ribbit)**: Delve into Ribbit's syntax, structure, and features. Learn how to extend its functionality and make it your own.
+3. **[Language Features and Extending Ribbit](./3.-Language-Features-and-Extending-Ribbit)**: Delve into Ribbit's syntax, structure, and features. Learn how to extend its functionality and make it your own.
 
-4. **[Deep Dive into Ribbit Architecture](./Deep-Dive-into-Ribbit-Architecture)**: Curious about what's under the hood? This section provides a detailed look at the inner workings of Ribbit, including its compiler, virtual machine, and bytecode representation.
+4. **[Deep Dive into Ribbit Architecture](./4.-Deep-Dive-into-Ribbit-Architecture)**: Curious about what's under the hood? This section provides a detailed look at the inner workings of Ribbit, including its compiler, virtual machine, and bytecode representation.
 
-5. **[Performance Metrics](./Performance-Metrics)**: Evaluate Ribbit's performance through this section. Understand its strengths and areas of improvement by looking at benchmarks and comparisons.
+5. **[Performance Metrics](./5.-Performance-Metrics)**: Evaluate Ribbit's performance through this section. Understand its strengths and areas of improvement by looking at benchmarks and comparisons.
 
-6. **[Version History](./Version-History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
+6. **[Version History](./6.-Version-History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
 
 7. **[Future Development](./Future-Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
 
