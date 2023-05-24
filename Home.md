@@ -21,11 +21,9 @@ Our documentation is organized into various sections to assist you in learning, 
 
 5. **[Performance Metrics](./Performance-Metrics)**: Evaluate Ribbit's performance through this section. Understand its strengths and areas of improvement by looking at benchmarks and comparisons.
 
-6. **[Community and Contributions](./community)**: Join our vibrant community! Here, you'll find guidelines on how to contribute to Ribbit, report bugs, or propose new features.
+6. **[Version History](./Version-History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
 
-7. **[Version History](./Version-History)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
-
-8. **[Future Development](./Future-Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
+7. **[Future Development](./Future-Development)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
 
 ---
 
