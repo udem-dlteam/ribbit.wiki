@@ -13,19 +13,19 @@ Our documentation is organized into various sections to assist you in learning, 
 
 1. **[Quick Overview](./Quick-Overview)**: Start here for a brief introduction to Ribbit, its core features, and its applications.
 
-2. **[Getting Started](./getting_started.md)**: This section guides you through the installation and setup process of Ribbit across various platforms.
+2. **[Getting Started](./getting-started)**: This section guides you through the installation and setup process of Ribbit across various platforms.
 
-3. **[Language Features and Extending Ribbit](./extensibility.md)**: Delve into Ribbit's syntax, structure, and features. Learn how to extend its functionality and make it your own.
+3. **[Language Features and Extending Ribbit](./extensibility)**: Delve into Ribbit's syntax, structure, and features. Learn how to extend its functionality and make it your own.
 
-4. **[Deep Dive into Ribbit Architecture](./deep_dive.md)**: Curious about what's under the hood? This section provides a detailed look at the inner workings of Ribbit, including its compiler, virtual machine, and bytecode representation.
+4. **[Deep Dive into Ribbit Architecture](./deep-dive)**: Curious about what's under the hood? This section provides a detailed look at the inner workings of Ribbit, including its compiler, virtual machine, and bytecode representation.
 
-5. **[Performance Metrics](./performance.md)**: Evaluate Ribbit's performance through this section. Understand its strengths and areas of improvement by looking at benchmarks and comparisons.
+5. **[Performance Metrics](./performance)**: Evaluate Ribbit's performance through this section. Understand its strengths and areas of improvement by looking at benchmarks and comparisons.
 
-6. **[Community and Contributions](./community.md)**: Join our vibrant community! Here, you'll find guidelines on how to contribute to Ribbit, report bugs, or propose new features.
+6. **[Community and Contributions](./community)**: Join our vibrant community! Here, you'll find guidelines on how to contribute to Ribbit, report bugs, or propose new features.
 
-7. **[Version History](./versions.md)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
+7. **[Version History](./versions)**: Trace Ribbit's journey through the years. Each version is listed chronologically along with the changes that were made.
 
-8. **[Future Development](./future.md)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
+8. **[Future Development](./future)**: Wondering about the future of Ribbit? Get a sneak peek at our plans for upcoming features and improvements.
 
 ---
 
